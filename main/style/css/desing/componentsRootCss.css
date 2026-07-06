@@ -1,0 +1,172 @@
+:root {
+
+    /* /---------------------/
+    /                        /                        
+    /          GREY          /
+    /                        /
+    /------------------------/ */
+
+    --gRoot-darkGrey: #131313;
+    --gRoot-midGrey:#1C1C1C;
+    --gRoot-magentaGrey: #1E1D20;
+    --gRoot-lightGrey: #9A9B9C;
+    --gRoot-greyBase: #2F2F2F;
+
+    /* /---------------------/
+    /                        /                        
+    /    STANDARD COLORS     /
+    /                        /
+    /------------------------/ */
+
+    --standard-green: #009906;
+    --standard-magenta: #A626F4;
+    --standard-blue: #2643FF;
+    --standard-organge: #DD8B00;
+    --standard-grey: #484947;
+    --standard-red: #FF1624;
+
+    /* /---------------------/
+    /                        /                        
+    /          WHITE         /
+    /                        /
+    /------------------------/ */
+
+    --wRoot-white: #FFFFFF;
+    --wRoot-midWhite: #D9D9D9;
+
+    /* /---------------------/
+    /                        /                        
+    /          OUTROS        /
+    /                        /
+    /------------------------/ */
+
+    --acess-green: #0dba14;
+    --acess-faceColor: #1278f3;
+
+}
+
+/* /-------------------------/
+    /                        /                        
+    /    CONTAINER/DIV       /
+    /                        /
+    /------------------------/ */
+
+body{
+    background-color: var(--wRoot-white);
+    font-family: Poppins, sans-serif;
+}
+
+.mainContainer{
+    background-color: var(--wRoot-white);
+    font-family: Poppins, sans-serif;
+}
+
+/* /-------------------------/
+    /                        /                        
+    /      ALIGN THINGS      /
+    /                        /
+    /------------------------/ */
+
+.flexContainer{
+        display: flex;
+    }
+
+    .flexColumn{
+        flex-direction: column;
+    }
+
+    .flexRow{
+        flex-direction: row;
+    }
+
+    .alignAllCenter{
+        align-items: center;
+        justify-content: center;
+    }
+
+    .alignAllEnd{
+        align-items:end;
+        justify-content: end;
+    }
+
+    .alignAllStat{
+        align-items:start;
+        justify-content: start;
+    }
+
+    .justifySpaceBetween{
+        justify-content: space-between;
+    }
+
+    .justifySpaceAround{
+        justify-content: space-around;
+    }
+
+    .justifySpaceEvenly{
+        justify-content: space-evenly;
+    }
+
+    .allScream{
+        width: 100vw;
+        height: 100vh;
+    }
+
+
+/* /-------------------------/
+    /                        /                        
+    /          IMG           /
+    /                        /
+    /------------------------/ */
+
+
+/* /-------------------------/
+    /                        /                        
+    /          TEXT          /
+    /                        /
+    /------------------------/ */
+
+
+
+/* /-------------------------/
+    /                        /                        
+    /         INPUTS         /
+    /                        /
+    /------------------------/ */
+
+
+/* /-------------------------/
+    /                        /                        
+    /         BTNS           /
+    /                        /
+    /------------------------/ */
+.buttonsEvent{
+    background-color: rgb(8, 184, 81);
+    width: 8vw;
+    height: 6vh;
+    border-radius: 1vh;
+    font-size: 3vh;
+    color: white;
+    border:none;
+    margin-left: 10vw;
+    transition: 0.5s;
+}
+.buttonsEvent:hover{
+    background-color: rgb(7, 111, 7);
+    transition: 0.5s;
+    cursor: pointer;
+}
+   
+/* /-------------------------/
+    /                        /                        
+    /         LINK           /
+    /                        /
+    /------------------------/ */
+
+    
+
+/* /-------------------------/
+    /                        /                        
+    /      ELEMENTS          /
+    /                        /
+    /------------------------/ */
+    

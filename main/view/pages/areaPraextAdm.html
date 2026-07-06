@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../../../main/style/css/desing/componentsRootCss.css">
+    <link rel="stylesheet" href="../../style/css/pages/areaPraextAdm.css">
+    <link rel="stylesheet" href="../../../main/style/css/pages/index.css">
+    <link rel="icon" type="image/png" href="../../assets/ES.png">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <title>EventShield</title>
+
+
+</head>
+<body>
+
+    <div class="sidebar">
+        <img src="../../../main/assets/iconeMenu.png" class="image" alt="">
+        <div id="icons_span">
+            <a href="#titulo_sobre"><ion-icon name="construct"></ion-icon><span>Configurações</span></a>
+            <a href="#titleProduct"><ion-icon name="document-attach"></ion-icon><span>Certificados</span></a>
+            <a href="eventosADM.html"><ion-icon name="calendar"></ion-icon><span>Eventos</span></a>
+            <a href="#titulo_contato"><ion-icon name="folder-open"></ion-icon><span>Histórico</span></a>
+            <a href="#titulo_sobre"><ion-icon name="call"></ion-icon><span>Contato</span></a>
+            <a href="../../../login.html"><ion-icon name="exit"></ion-icon><span>Sair</span></a>
+        </div>
+    </div>
+
+    <div class="headerContainer flexContainer alignAllCenter flexRow">
+        <div class="alignAllCenter flexRow flexContainer">
+            <h1 class="titleSystem"><i>SGCE</i></h1>
+            <h1 class="textEvent">cargo: Admin Global</h1>
+            <div class="contentPerfilUser flexContainer alignAllCenter flexRow">
+                <img src="../../../main/assets/imgUser.jpg" alt="" class="imgUser">
+                <h1><i>USER</i></h1>
+            </div>
+        </div>
+    </div>
+
+    <div class="mainContainer allScream flexContainer flexColumn alignAllCenter">
+        <div class="mainContent flexContainer flexColumn alignAllCenter">
+            <i><h1 class="titleAreaPraxt">Área PRAExt's</h1></i>
+            
+            <button id="btnAbrirModal" class="btnAdicionarPraext">Adicionar</button>
+            
+            <div id="listaPraexts" class="eventList flexContainer flexColumn alignAllCenter">
+                
+                <div class="eventCard cardPraext flexContainer flexRow alignAllCenter">
+                    <div class="sectionLeftCard flexContainer flexColumn alignAllStat">
+                        <h1 class="nomeEvento">Gabriel Bach</h1>
+                        <h2 class="dataEvento">UTFPR Campus Pato Branco - DAINF</h2>
+                    </div>
+                    <div class="sectionRightCard flexContainer flexColumn alignAllStat">
+                        <strong><label class="statusEvento">Status: <span>DISPONIVEL</span></label></strong>
+                        <a href="#" class="btnCertificado">Visualizar eventos</a>
+                    </div>
+                    <div class="btnLixeira flexContainer alignAllCenter flexColumn">
+                        <div class="contentIconeBtnEventosLixeira flexContainer alignAllCenter">
+                            <img class="iconeBtnEventos" src="../../../main/assets/iconeLixeira.png" alt="">
+                        </div>
+                        <p class="textBtnEventos">Deletar PRAExt</p>
+                    </div>
+                </div>
+
+                <div class="eventCard cardPraext flexContainer flexRow alignAllCenter">
+                    <div class="sectionLeftCard flexContainer flexColumn alignAllStat">
+                        <h1 class="nomeEvento">Marco André Matos</h1>
+                        <h2 class="dataEvento">UTFPR Campus Pato Branco - DAINF</h2>
+                    </div>
+                    <div class="sectionRightCard flexContainer flexColumn alignAllStat">
+                        <strong><label class="statusEvento">Status: <span>DISPONIVEL</span></label></strong>
+                        <a href="#" class="btnCertificado">Visualizar eventos</a>
+                    </div>
+                    <div class="btnLixeira flexContainer alignAllCenter flexColumn">
+                        <div class="contentIconeBtnEventosLixeira flexContainer alignAllCenter">
+                            <img class="iconeBtnEventos" src="../../../main/assets/iconeLixeira.png" alt="">
+                        </div>
+                        <p class="textBtnEventos">Deletar PRAExt</p>
+                    </div>
+                </div>
+
+                <div class="eventCard cardPraext flexContainer flexRow alignAllCenter">
+                    <div class="sectionLeftCard flexContainer flexColumn alignAllStat">
+                        <h1 class="nomeEvento">Murilo Henrique</h1>
+                        <h2 class="dataEvento">UTFPR Campus Pato Branco - DAINF</h2>
+                    </div>
+                    <div class="sectionRightCard flexContainer flexColumn alignAllStat">
+                        <strong><label class="statusEvento">Status: <span>DISPONIVEL</span></label></strong>
+                        <a href="#" class="btnCertificado">Visualizar eventos</a>
+                    </div>
+                    <div class="btnLixeira flexContainer alignAllCenter flexColumn">
+                        <div class="contentIconeBtnEventosLixeira flexContainer alignAllCenter">
+                            <img class="iconeBtnEventos" src="../../../main/assets/iconeLixeira.png" alt="">
+                        </div>
+                        <p class="textBtnEventos">Deletar PRAExt</p>
+                    </div>
+                </div>
+
+                <div class="eventCard cardPraext flexContainer flexRow alignAllCenter">
+                    <div class="sectionLeftCard flexContainer flexColumn alignAllStat">
+                        <h1 class="nomeEvento">Caio Ferreira Felicio</h1>
+                        <h2 class="dataEvento">UTFPR Campus Pato Branco - DAINF</h2>
+                    </div>
+                    <div class="sectionRightCard flexContainer flexColumn alignAllStat">
+                        <strong><label class="statusEvento">Status: <span>DISPONIVEL</span></label></strong>
+                        <a href="#" class="btnCertificado">Visualizar eventos</a>
+                    </div>
+                    <div class="btnLixeira flexContainer alignAllCenter flexColumn">
+                        <div class="contentIconeBtnEventosLixeira flexContainer alignAllCenter">
+                            <img class="iconeBtnEventos" src="../../../main/assets/iconeLixeira.png" alt="">
+                        </div>
+                        <p class="textBtnEventos">Deletar PRAExt</p>
+                    </div>
+                </div>
+
+                <div class="eventCard cardPraext flexContainer flexRow alignAllCenter">
+                    <div class="sectionLeftCard flexContainer flexColumn alignAllStat">
+                        <h1 class="nomeEvento">Guilherme Augusto</h1>
+                        <h2 class="dataEvento">UTFPR Campus Pato Branco - DAINF</h2>
+                    </div>
+                    <div class="sectionRightCard flexContainer flexColumn alignAllStat">
+                        <strong><label class="statusEvento">Status: <span>DISPONIVEL</span></label></strong>
+                        <a href="#" class="btnCertificado">Visualizar eventos</a>
+                    </div>
+                    <div class="btnLixeira flexContainer alignAllCenter flexColumn">
+                        <div class="contentIconeBtnEventosLixeira flexContainer alignAllCenter">
+                            <img class="iconeBtnEventos" src="../../../main/assets/iconeLixeira.png" alt="">
+                        </div>
+                        <p class="textBtnEventos">Deletar PRAExt</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="praextModal" class="modal-overlay">
+        <div class="modal-box">
+            <h2>Cadastrar Novo PRAExt</h2>
+            <form id="formNovoPraext">
+                <div class="form-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" placeholder="Ex: João da Silva" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail Institucional</label>
+                    <input type="email" id="email" placeholder="Ex: joao@utfpr.edu.br" required>
+                </div>
+                <div class="form-group">
+                    <label for="departamento">Campus e Departamento</label>
+                    <input type="text" id="departamento" placeholder="Ex: UTFPR Campus Pato Branco - DAINF" required>
+                </div>
+                <div class="form-group">
+                    <label for="status">Status Inicial</label>
+                    <select id="status">
+                        <option value="DISPONIVEL">DISPONÍVEL</option>
+                        <option value="INDISPONIVEL">INDISPONÍVEL</option>
+                    </select>
+                </div>
+                <div class="modal-buttons">
+                    <button type="button" id="btnCancelarModal" class="modal-btn btn-cancel">Cancelar</button>
+                    <button type="submit" class="modal-btn btn-submit">Salvar e Convidar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+
+<script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+<script>lucide.createIcons();</script>
+
+<script>
+    const modal = document.getElementById('praextModal');
+    const btnAbrir = document.getElementById('btnAbrirModal');
+    const btnCancelar = document.getElementById('btnCancelarModal');
+    const form = document.getElementById('formNovoPraext');
+    const listaPraexts = document.getElementById('listaPraexts');
+
+    btnAbrir.addEventListener('click', () => {
+        modal.classList.add('active');
+    });
+
+    const fecharModal = () => {
+        modal.classList.remove('active');
+        form.reset();
+    };
+
+    btnCancelar.addEventListener('click', fecharModal);
+
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) fecharModal();
+    });
+
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const nomeValor = document.getElementById('nome').value;
+        const emailValor = document.getElementById('email').value;
+        const deptoValor = document.getElementById('departamento').value;
+        const statusValor = document.getElementById('status').value;
+
+        // Identifica qual classe de cor deve ser usada baseado na escolha do Select
+        let classeStatus = 'status-disponivel';
+        if (statusValor === 'INDISPONIVEL') {
+            classeStatus = 'status-indisponivel';
+        }
+
+        const novoCard = document.createElement('div');
+        novoCard.className = 'eventCard cardPraext flexContainer flexRow alignAllCenter';
+        
+        // Injeta a classe dinamicamente na tag span: class="${classeStatus}"
+        novoCard.innerHTML = `
+            <div class="sectionLeftCard flexContainer flexColumn alignAllStat">
+                <h1 class="nomeEvento">${nomeValor}</h1>
+                <h2 class="dataEvento">${deptoValor}</h2>
+            </div>
+            <div class="sectionRightCard flexContainer flexColumn alignAllStat">
+                <strong><label class="statusEvento">Status: <span class="${classeStatus}">${statusValor}</span></label></strong>
+                <a href="#" class="btnCertificado">Visualizar eventos</a>
+            </div>
+            <div class="btnLixeira flexContainer alignAllCenter flexColumn">
+                <div class="contentIconeBtnEventosLixeira flexContainer alignAllCenter">
+                    <img class="iconeBtnEventos" src="../../../main/assets/iconeLixeira.png" alt="">
+                </div>
+                <p class="textBtnEventos">Deletar PRAExt</p>
+            </div>
+        `;
+
+        novoCard.querySelector('.btnLixeira').addEventListener('click', () => {
+            if(confirm(`Deseja mesmo remover ${nomeValor}?`)) {
+                novoCard.remove();
+            }
+        });
+
+        listaPraexts.prepend(novoCard);
+
+        alert(`Sucesso! Um convite de acesso foi enviado para: ${emailValor}`);
+        fecharModal();
+    });
+
+    document.querySelectorAll('.btnLixeira').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const card = btn.closest('.eventCard');
+            const nomeCard = card.querySelector('.nomeEvento').textContent;
+            if(confirm(`Deseja mesmo remover ${nomeCard}?`)) {
+                card.remove();
+            }
+        });
+    });
+</script>
+</html>

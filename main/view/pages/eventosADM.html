@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../../../main/style/css/desing/componentsRootCss.css">
+    <link rel="stylesheet" href="../../../main/style/css/pages/index.css">
+    <link rel="icon" type="image/png" href="../../assets/ES.png">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <title>EventShield</title>
+</head>
+<body>
+
+    <div class="sidebar">
+        <img src="../../../main/assets/iconeMenu.png" class="image" alt="Ícone Menu">
+        <div id="icons_span">
+            <a href="#titulo_sobre"><ion-icon name="construct"></ion-icon><span>Configurações</span></a>
+            <a href="areaPraextAdm.html"><ion-icon name="people"></ion-icon><span>Area PRAExt</span></a>
+            <a href="#titleProduct"><ion-icon name="document-attach"></ion-icon><span>Certificados</span></a>
+            <a href="#titulo_contato"><ion-icon name="folder-open"></ion-icon><span>Histórico</span></a>
+            <a href="#titulo_sobre"><ion-icon name="call"></ion-icon><span>Contato</span></a>
+            <a href="../../../login.html"><ion-icon name="exit"></ion-icon><span>Sair</span></a>
+        </div>
+    </div>
+
+    <div class="headerContainer flexContainer alignAllCenter flexRow">
+        <div class="alignAllCenter flexRow flexContainer">
+            <h1 class="titleSystem"><i>SGCE</i></h1>
+            <h1 class="textEvent">cargo: Admin Global</h1>
+            <div class="contentPerfilUser flexContainer alignAllCenter flexRow">
+                <img src="../../../main/assets/imgUser.jpg" alt="Usuário" class="imgUser">
+                <h1><i>USER</i></h1>
+            </div>
+        </div>
+    </div>
+
+    <div class="mainContainer allScream flexContainer flexColumn alignAllCenter">
+        <div class="mainContent flexContainer flexColumn alignAllCenter">
+            <div class="search-row flexContainer flexRow alignAllCenter">
+                <div class="search-bar-wrapper flexContainer flexRow alignAllCenter">
+                    <input type="text" class="search-input" placeholder="Buscar Por Eventos">
+                    <button class="search-icon-btn" title="Pesquisar">
+                        <i data-lucide="search" style="width: 22px; height: 22px;"></i>
+                    </button>
+                </div>
+                <button class="filter-btn" title="Filtros Avançados">
+                    <i data-lucide="sliders-horizontal" style="width: 26px; height: 26px;"></i>
+                </button>
+            </div>
+            
+            <div class="eventList flexContainer flexColumn alignAllCenter">
+                
+                <div class="eventCard flexContainer row alignAllCenter">
+                    <div class="sectionLeftCard flexContainer flexColumn alignAllStat">
+                        <h1 class="nomeEvento">II Workshop de Engenharia de Software #6752</h1>
+                        <h2 class="dataEvento">02/10/2023 - 07/10/2023</h2>
+                        <h2 class="dataEvento">Professor(es): Dr. João da Silva</h2>
+                        <p class="descricaoEvento">
+                            Imersão prática nas ferramentas e metodologias utilizadas pelas grandes empresas de tecnologia.
+                            O workshop abordará arquitetura de sistemas, padrões de projeto (Design Patterns), testes automatizados e introdução a esteiras de CI/CD.
+                        </p>
+                    </div>
+                    <div class="sectionRightCard flexContainer flexColumn alignAllStat">
+                        <strong><label class="statusEvento">Status: <span class="status-aprovado">Aprovado</span></label></strong>
+                        <a href="#" class="btnCertificado">Gerar Certificados</a>
+                        <div class="btnEvento flexContainer alignAllCenter flexRow">
+                            <div class="btnEditar flexContainer alignAllCenter flexColumn">
+                                <div class="contentIconeBtnEventosEditar flexContainer alignAllCenter">
+                                    <img class="iconeBtnEventos" src="../../../main/assets/iconeEditar.png" alt="Editar">
+                                </div>
+                                <p class="textBtnEventos">Editar</p>
+                            </div>
+                            <div class="btnLixeira flexContainer alignAllCenter flexColumn">
+                                <div class="contentIconeBtnEventosLixeira flexContainer alignAllCenter">
+                                    <img class="iconeBtnEventos" src="../../../main/assets/iconeLixeira.png" alt="Excluir">
+                                </div>
+                                <p class="textBtnEventos">Excluir</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="eventCard flexContainer row alignAllCenter">
+                    <div class="sectionLeftCard flexContainer flexColumn alignAllStat">
+                        <h1 class="nomeEvento">Metodologias Ágeis Avançadas #1290</h1>
+                        <h2 class="dataEvento">15/11/2023 - 18/11/2023</h2>
+                        <h2 class="dataEvento">Professor(es): Dr. João da Silva e Dra. Maria Oliveira</h2>
+                        <p class="descricaoEvento">
+                            Treinamento focado em práticas ágeis de larga escala utilizando frameworks modernos de mercado para otimização de squads.
+                        </p>
+                    </div>
+                    <div class="sectionRightCard flexContainer flexColumn alignAllStat">
+                        <strong><label class="statusEvento">Status: <span class="status-pendente">Pendente</span></label></strong>
+                        <a href="#" class="btnCertificado">Gerar Certificados</a>
+                        <div class="btnEvento flexContainer alignAllCenter flexRow">
+                            <div class="btnEditar flexContainer alignAllCenter flexColumn">
+                                <div class="contentIconeBtnEventosEditar flexContainer alignAllCenter">
+                                    <img class="iconeBtnEventos" src="../../../main/assets/iconeEditar.png" alt="Editar">
+                                </div>
+                                <p class="textBtnEventos">Editar</p>
+                            </div>
+                            <div class="btnLixeira flexContainer alignAllCenter flexColumn">
+                                <div class="contentIconeBtnEventosLixeira flexContainer alignAllCenter">
+                                    <img class="iconeBtnEventos" src="../../../main/assets/iconeLixeira.png" alt="Excluir">
+                                </div>
+                                <p class="textBtnEventos">Excluir</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="deleteModal" class="modal-overlay">
+        <div class="modal-box">
+            <h2>Confirmar Exclusão</h2>
+            <p>Você tem certeza que deseja deletar este evento? Esta ação não poderá ser desfeita.</p>
+            <div class="modal-buttons">
+                <button id="btnCancelDelete" class="modal-btn btn-cancel">Cancelar</button>
+                <button id="btnConfirmDelete" class="modal-btn btn-confirm">Deletar</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="editModal" class="modal-overlay">
+        <div class="modal-box">
+            <h2>Editar Informações do Evento</h2>
+            <form id="formEditarEvento">
+                <div class="form-group">
+                    <label for="editNome">Nome do Evento</label>
+                    <input type="text" id="editNome" required>
+                </div>
+                
+                <div class="form-row-double">
+                    <div class="form-group">
+                        <label for="editDataInicio">Data Início</label>
+                        <input type="text" id="editDataInicio" placeholder="dd/mm/aaaa" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="editDataFim">Data Término</label>
+                        <input type="text" id="editDataFim" placeholder="dd/mm/aaaa" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="editProfessores">Professor(es) Responsável(is)</label>
+                    <input type="text" id="editProfessores" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="editDescricao">Descrição Resumida</label>
+                    <textarea id="editDescricao" rows="3" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="editStatus">Status da Aprovação</label>
+                    <select id="editStatus">
+                        <option value="Aprovado">Aprovado</option>
+                        <option value="Pendente">Pendente</option>
+                        <option value="Recusado">Recusado</option>
+                    </select>
+                </div>
+
+                <div class="modal-buttons">
+                    <button type="button" id="btnCancelEdit" class="modal-btn btn-cancel">Cancelar</button>
+                    <button type="submit" class="modal-btn btn-submit">Salvar Alterações</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+
+<script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+<script>lucide.createIcons();</script>
+
+<script>
+    /* LÓGICA DE EXCLUSÃO (MODAL DELETAR) */
+    const deleteModal = document.getElementById('deleteModal');
+    const btnCancelDelete = document.getElementById('btnCancelDelete');
+    const btnConfirmDelete = document.getElementById('btnConfirmDelete');
+    let cardParaDeletar = null;
+
+    document.querySelectorAll('.btnLixeira').forEach(button => {
+        button.addEventListener('click', () => {
+            cardParaDeletar = button.closest('.eventCard');
+            deleteModal.classList.add('active');
+        });
+    });
+
+    btnCancelDelete.addEventListener('click', () => {
+        deleteModal.classList.remove('active');
+        cardParaDeletar = null;
+    });
+
+    btnConfirmDelete.addEventListener('click', () => {
+        if (cardParaDeletar) {
+            cardParaDeletar.remove();
+            deleteModal.classList.remove('active');
+            cardParaDeletar = null;
+        }
+    });
+
+
+    /* LÓGICA DE EDIÇÃO (MODAL FORMULÁRIO DE EVENTOS) */
+    const editModal = document.getElementById('editModal');
+    const btnCancelEdit = document.getElementById('btnCancelEdit');
+    const formEditarEvento = document.getElementById('formEditarEvento');
+    let cardParaEditar = null;
+
+    const inputNome = document.getElementById('editNome');
+    const inputDataInicio = document.getElementById('editDataInicio');
+    const inputDataFim = document.getElementById('editDataFim');
+    const inputProfessores = document.getElementById('editProfessores');
+    const inputDescricao = document.getElementById('editDescricao');
+    const inputStatus = document.getElementById('editStatus');
+
+    const mapearBotoesEditar = () => {
+        document.querySelectorAll('.btnEditar').forEach(button => {
+            button.removeAttribute('onclick'); 
+            
+            button.addEventListener('click', () => {
+                cardParaEditar = button.closest('.eventCard');
+
+                const nomeAtual = cardParaEditar.querySelector('.nomeEvento').textContent.trim();
+                
+                const todasAsDatas = cardParaEditar.querySelectorAll('.dataEvento');
+                const datasTexto = todasAsDatas[0].textContent.trim();
+                const arrayDatas = datasTexto.split(' - ');
+                const dataInicioAtual = arrayDatas[0] || '';
+                const dataFimAtual = arrayDatas[1] || '';
+
+                const profTexto = todasAsDatas[1].textContent.trim();
+                const professoresAtual = profTexto.replace('Professor(es): ', '');
+
+                const descAtual = cardParaEditar.querySelector('.descricaoEvento').textContent.trim();
+
+                const statusAtual = cardParaEditar.querySelector('.statusEvento span').textContent.trim();
+
+                inputNome.value = nomeAtual;
+                inputDataInicio.value = dataInicioAtual;
+                inputDataFim.value = dataFimAtual;
+                inputProfessores.value = professoresAtual;
+                inputDescricao.value = descAtual;
+                inputStatus.value = statusAtual;
+
+                editModal.classList.add('active');
+            });
+        });
+    };
+
+    mapearBotoesEditar();
+
+    btnCancelEdit.addEventListener('click', () => {
+        editModal.classList.remove('active');
+        cardParaEditar = null;
+    });
+
+    formEditarEvento.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        if (cardParaEditar) {
+            const todasAsDatas = cardParaEditar.querySelectorAll('.dataEvento');
+            const spanStatus = cardParaEditar.querySelector('.statusEvento span');
+
+            cardParaEditar.querySelector('.nomeEvento').textContent = inputNome.value;
+            todasAsDatas[0].textContent = `${inputDataInicio.value} - ${inputDataFim.value}`;
+            todasAsDatas[1].textContent = `Professor(es): ${inputProfessores.value}`;
+            cardParaEditar.querySelector('.descricaoEvento').textContent = inputDescricao.value;
+            spanStatus.textContent = inputStatus.value;
+
+            spanStatus.classList.remove('status-aprovado', 'status-pendente', 'status-recusado');
+            if (inputStatus.value === 'Aprovado') {
+                spanStatus.classList.add('status-aprovado');
+            } else if (inputStatus.value === 'Pendente') {
+                spanStatus.classList.add('status-pendente');
+            } else if (inputStatus.value === 'Recusado') {
+                spanStatus.classList.add('status-recusado');
+            }
+
+            editModal.classList.remove('active');
+            cardParaEditar = null;
+        }
+    });
+
+    window.addEventListener('click', (e) => {
+        if (e.target === deleteModal) {
+            deleteModal.classList.remove('active');
+            cardParaDeletar = null;
+        }
+        if (e.target === editModal) {
+            editModal.classList.remove('active');
+            cardParaEditar = null;
+        }
+    });
+</script>
+</html>
